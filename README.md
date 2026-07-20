@@ -1,21 +1,28 @@
 <!-- Header Banner -->
 <div align="center">
 
-![Banner](https://capsule-render.vercel.app/api?type=waving&color=0:gradient:8A2387,1:E94057,2:F12711&height=220&text=Hi%20there,%20I'm%20Luis%20Enrique%20Jarquín!&fontAlign=50&fontAlignY=38&desc=Software%20Engineer%20|%205+%20Years%20Experience&descAlign=50&descAlignY=60)
-
-# 👨‍💻 Luis Enrique Jarquín
-
-### 🚀 Software Engineer | Full Stack Developer | Tech Enthusiast
-
-[![Location](https://img.shields.io/badge/📍-Panama-FF6B6B?style=for-the-badge)](https://www.google.com/maps/search/Panama)
-[![Experience](https://img.shields.io/badge/⏳-5+%20Years-4ECDC4?style=for-the-badge)](#)
-[![Status](https://img.shields.io/badge/✅-Open%20to%20Collaboration-95E1D3?style=for-the-badge)](#)
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=luisjarquin&show_icons=true&theme=gradient&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=FFFFFF&icon_color=00C7B7)
-
----
+![Banner](https://capsule-render.vercel.app/api?type=waving&color=0:gradient:8A2387,1:E94057,2:F12711&height=220&text=Hi%20there,%20I'm%20Luis%20Enrique!&fontAlign=50&fontAlignY=38&desc=Software%20Engineer%20|%205+%20Years%20Experience&descAlign=50&descAlignY=60)
 
 </div>
+
+<table align="center" width="100%">
+  <tr>
+    <td align="center">
+      <h1>👨‍💻 Luis Enrique Jarquin Cornejo</h1>
+      <h3>🚀 Software Engineer | Full Stack Developer | Tech Enthusiast</h3>
+      <br/>
+      <table align="center">
+        <tr>
+          <td><img src="https://img.shields.io/badge/📍-Panama-FF6B6B?style=for-the-badge"/></td>
+          <td><img src="https://img.shields.io/badge/⏳-5+%20Years-4ECDC4?style=for-the-badge"/></td>
+          <td><img src="https://img.shields.io/badge/✅-Open%20to%20Collaboration-95E1D3?style=for-the-badge"/></td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
+
+---
 
 ## 🎯 Sobre Mí
 
@@ -84,6 +91,7 @@
 <table>
   <tr>
     <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="50" height="50"/><br/><sub><b>AWS</b></sub></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" width="50" height="50"/><br/><sub><b>Azure</b></sub></td>
     <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/netlify/netlify-original.svg" width="50" height="50"/><br/><sub><b>Netlify</b></sub></td>
     <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vercel/vercel-original.svg" width="50" height="50"/><br/><sub><b>Vercel</b></sub></td>
   </tr>
@@ -99,18 +107,6 @@
     <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pycharm/pycharm-original.svg" width="50" height="50"/><br/><sub><b>PyCharm</b></sub></td>
   </tr>
 </table>
-
-</div>
-
----
-
-## 📊 Estadísticas de GitHub
-
-<div align="center">
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=luisjarquin&layout=compact&theme=gradient&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=FFFFFF)
-
-![Streak Stats](https://streak-stats.demolab.com/?user=luisjarquin&theme=dark&hide_border=true&background=0D1117)
 
 </div>
 
@@ -142,12 +138,13 @@
 
 ---
 
-<div align="center">
-
-**¡Gracias por visitar mi perfil!** 🙏
-
-*Hecho con ❤️ desde Panamá*
-
-![Footer](https://capsule-render.vercel.app/api?type=footprint&color=0:gradient:8A2387,1:E94057,2:F12711&height=100)
-
-</div>
+<table align="center" width="100%">
+  <tr>
+    <td align="center">
+      <img src="https://capsule-render.vercel.app/api?type=footprint&color=0:gradient:8A2387,1:E94057,2:F12711&height=100" width="100%"/>
+      <br/><br/>
+      <h4>📍 Based in Panama | Building digital experiences since 2019</h4>
+      <sub>Feel free to reach out for collaborations, mentorship, or tech discussions!</sub>
+    </td>
+  </tr>
+</table>
