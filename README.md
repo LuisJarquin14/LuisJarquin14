@@ -1,76 +1,150 @@
-# 👋 Sobre mí
+<!-- Header Banner -->
+<div align="center">
 
-Soy **Luis Enrique Jarquin**, un **Software Engineer** con más de **5 años de experiencia** en el desarrollo de aplicaciones web y soluciones tecnológicas innovadoras. Mi pasión por la programación y la tecnología me ha llevado a especializarme en el diseño y construcción de sistemas escalables, eficientes y centrados en el usuario.
+![Banner](https://capsule-render.vercel.app/api?type=waving&color=0:gradient:8A2387,1:E94057,2:F12711&height=220&text=Hi%20there,%20I'm%20Luis%20Enrique!&fontAlign=50&fontAlignY=38&desc=Software%20Engineer%20|%205+%20Years%20Experience&descAlign=50&descAlignY=60)
 
-Además de mi experiencia técnica, valoro el trabajo en equipo, la comunicación efectiva y la capacidad de adaptarme a nuevos desafíos. Siempre estoy buscando oportunidades para aprender, crecer y contribuir a proyectos que generen un impacto significativo.
+</div>
 
-**No estoy en búsqueda activa de empleo**, pero estoy abierto a colaborar en proyectos interesantes, mentorías o charlas sobre desarrollo de software. Si tienes una idea o proyecto en mente, no dudes en contactarme.
+<table align="center" width="100%">
+  <tr>
+    <td align="center">
+      <h1>👨‍💻 Luis Enrique Jarquin Cornejo</h1>
+      <h3>🚀 Software Engineer | Full Stack Developer | Tech Enthusiast</h3>
+      <br/>
+      <table align="center">
+        <tr>
+          <td><img src="https://img.shields.io/badge/📍-Panama-FF6B6B?style=for-the-badge"/></td>
+          <td><img src="https://img.shields.io/badge/⏳-5+%20Years-4ECDC4?style=for-the-badge"/></td>
+          <td><img src="https://img.shields.io/badge/✅-Open%20to%20Collaboration-95E1D3?style=for-the-badge"/></td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
 
 ---
 
-# 📧 Contacto
+## 🎯 Sobre Mí
 
-- **Email:** [luisjarquin.14@hotmail.com](mailto:luisjarquin.14@hotmail.com)
-- **Teléfono:** +507 6696-3027
-- **Ubicación:** Ciudad de Panamá, Panamá Oeste
+<div align="center">
+
+![Profile GIF](https://media.giphy.com/media/Code/20gIFSS0fUZti/giphy.gif)
+
+</div>
+
+> 💡 **Software Engineer** apasionado por crear soluciones tecnológicas innovadoras y escalables. Con más de **5 años de experiencia** en el desarrollo de aplicaciones web, me especializo en construir sistemas eficientes centrados en el usuario.
+
+✨ **Lo que me define:**
+- 🎯 Enfoque en código limpio y mejores prácticas
+- 🤝 Valoración del trabajo en equipo y comunicación efectiva
+- 📚 Aprendizaje continuo y adaptación a nuevos desafíos
+- 💡 Búsqueda constante de impacto significativo
+
+> ⚠️ **Nota:** *No estoy en búsqueda activa de empleo*, pero estoy abierto a colaborar en proyectos interesantes, mentorías o charlas sobre desarrollo de software.
 
 ---
 
-## 🌐 Redes Sociales
+## 🛠️ Tech Stack & Habilidades
 
-[![Instagram](https://img.shields.io/badge/Instagram-FF4500.svg?logo=instagram&logoColor=white)](https://www.instagram.com/enriquedrum/)
-[![X (Twitter)](https://img.shields.io/badge/X-FF4500.svg?logo=x&logoColor=white)](https://x.com/enriquedrum)
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2.svg?logo=facebook&logoColor=white)](https://www.facebook.com/luis.e.jarquin/)
+<div align="center">
+
+### Lenguajes de Programación
+<table>
+  <tr>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="50" height="50"/><br/><sub><b>JavaScript</b></sub></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="50" height="50"/><br/><sub><b>TypeScript</b></sub></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="50" height="50"/><br/><sub><b>Python</b></sub></td>
+  </tr>
+</table>
+
+### Frontend Development
+<table>
+  <tr>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="50" height="50"/><br/><sub><b>HTML5</b></sub></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="50" height="50"/><br/><sub><b>CSS3</b></sub></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg" width="50" height="50"/><br/><sub><b>Vue.js</b></sub></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nuxtjs/nuxtjs-original.svg" width="50" height="50"/><br/><sub><b>Nuxt.js</b></sub></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" width="50" height="50"/><br/><sub><b>Tailwind</b></sub></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" width="50" height="50"/><br/><sub><b>Bootstrap</b></sub></td>
+  </tr>
+</table>
+
+### Backend Development
+<table>
+  <tr>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="50" height="50"/><br/><sub><b>Node.js</b></sub></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nestjs/nestjs-original.svg" width="50" height="50"/><br/><sub><b>Nest.js</b></sub></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" width="50" height="50"/><br/><sub><b>Django</b></sub></td>
+  </tr>
+</table>
+
+### Bases de Datos
+<table>
+  <tr>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="50" height="50"/><br/><sub><b>PostgreSQL</b></sub></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="50" height="50"/><br/><sub><b>MySQL</b></sub></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" width="50" height="50"/><br/><sub><b>SQLite</b></sub></td>
+  </tr>
+</table>
+
+### Cloud & DevOps
+<table>
+  <tr>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="50" height="50"/><br/><sub><b>AWS</b></sub></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" width="50" height="50"/><br/><sub><b>Azure</b></sub></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/netlify/netlify-original.svg" width="50" height="50"/><br/><sub><b>Netlify</b></sub></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vercel/vercel-original.svg" width="50" height="50"/><br/><sub><b>Vercel</b></sub></td>
+  </tr>
+</table>
+
+### Herramientas & IDEs
+<table>
+  <tr>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="50" height="50"/><br/><sub><b>Git</b></sub></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="50" height="50"/><br/><sub><b>GitHub</b></sub></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gitlab/gitlab-original.svg" width="50" height="50"/><br/><sub><b>GitLab</b></sub></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="50" height="50"/><br/><sub><b>VS Code</b></sub></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pycharm/pycharm-original.svg" width="50" height="50"/><br/><sub><b>PyCharm</b></sub></td>
+  </tr>
+</table>
+
+</div>
 
 ---
 
-# 💻 Tecnologías que utilizo
+## 🌐 Conectemos
 
-## Lenguajes de Programación
+<div align="center">
 
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+### 📫 ¡Siempre disponible para conectar!
 
-## Frontend
+[![Email](https://img.shields.io/badge/📧-luisjarquin.14@hotmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:luisjarquin.14@hotmail.com)
+[![Phone](https://img.shields.io/badge/📱-%2B507%206696--3027-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](tel:+50766963027)
 
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![Vue.js](https://img.shields.io/badge/vue.js-%234FC08D.svg?style=for-the-badge&logo=vuedotjs&logoColor=white)
-![Nuxt.js](https://img.shields.io/badge/Nuxt.js-%2300C58E.svg?style=for-the-badge&logo=nuxtdotjs&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/tailwindcss-%2338B2E3.svg?style=for-the-badge&logo=tailwindcss&logoColor=white)
+### 📲 Redes Sociales
 
-## Backend
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/enriquedrum/)
+[![Twitter/X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/enriquedrum)
+[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/luis.e.jarquin/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](#)
 
-![Node.js](https://img.shields.io/badge/node.js-6DA55E?style=for-the-badge&logo=node.js&logoColor=white)
-![Nest.js](https://img.shields.io/badge/nest.js-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white)
-![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white)
+---
 
-## Bases de Datos
+### 🏆 Perfil Resumen
 
-![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
+![Profile Views](https://komarev.com/ghpvc/?username=luisjarquin&style=for-the-badge&color=00C7B7)
 
-## Cloud y DevOps
+</div>
 
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7)
-![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
+---
 
-## Herramientas de Desarrollo
-
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white)
-![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078D7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91.svg?style=for-the-badge&logo=visual-studio&logoColor=white)
-![PyCharm](https://img.shields.io/badge/PyCharm-000000.svg?style=for-the-badge&logo=pycharm&logoColor=white)
-
-## Diseño y Otros
-
-![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white)
-![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
-![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white)
+<table align="center" width="100%">
+  <tr>
+    <td align="center">
+      <img src="https://capsule-render.vercel.app/api?type=footprint&color=0:gradient:8A2387,1:E94057,2:F12711&height=100" width="100%"/>
+      <br/><br/>
+      <h4>📍 Based in Panama | Building digital experiences since 2019</h4>
+      <sub>Feel free to reach out for collaborations, mentorship, or tech discussions!</sub>
+    </td>
+  </tr>
+</table>
