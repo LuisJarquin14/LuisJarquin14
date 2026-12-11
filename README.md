@@ -1,150 +1,119 @@
-<!-- Header Banner -->
 <div align="center">
+  <img src="./assets/banner.svg" alt="Luis Enrique Jarquin Cornejo — Software Engineer and Full Stack Developer. Build with purpose. Engineer with precision. Create with authenticity." width="100%" />
 
-![Banner](https://capsule-render.vercel.app/api?type=waving&color=0:gradient:8A2387,1:E94057,2:F12711&height=220&text=Hi%20there,%20I'm%20Luis%20Enrique!&fontAlign=50&fontAlignY=38&desc=Software%20Engineer%20|%205+%20Years%20Experience&descAlign=50&descAlignY=60)
-
+  <p>
+    <a href="https://github.com/LuisJarquin14"><img src="https://img.shields.io/badge/GitHub-LuisJarquin14-24292f?style=flat-square&amp;logo=github&amp;logoColor=white" alt="GitHub" /></a>
+    <a href="mailto:luisjarquin.14@hotmail.com"><img src="https://img.shields.io/badge/Email-Contact-E33A53?style=flat-square&amp;logo=maildotru&amp;logoColor=white" alt="Email" /></a>
+    <img src="https://img.shields.io/badge/Based%20in-Panama-24292f?style=flat-square" alt="Based in Panama" />
+    <img src="https://img.shields.io/badge/Experience-5%2B%20years-E33A53?style=flat-square" alt="5+ years of experience" />
+  </p>
+  <p><b>Software Engineer · Full Stack Developer · Owner of Códice</b></p>
+  <p><a href="#about-me">About</a> · <a href="#featured-project--bluebank">Featured project</a> · <a href="#technology-stack">Stack</a> · <a href="#lets-connect">Contact</a></p>
 </div>
 
-<table align="center" width="100%">
-  <tr>
-    <td align="center">
-      <h1>👨‍💻 Luis Enrique Jarquin Cornejo</h1>
-      <h3>🚀 Software Engineer | Full Stack Developer | Tech Enthusiast</h3>
-      <br/>
-      <table align="center">
-        <tr>
-          <td><img src="https://img.shields.io/badge/📍-Panama-FF6B6B?style=for-the-badge"/></td>
-          <td><img src="https://img.shields.io/badge/⏳-5+%20Years-4ECDC4?style=for-the-badge"/></td>
-          <td><img src="https://img.shields.io/badge/✅-Open%20to%20Collaboration-95E1D3?style=for-the-badge"/></td>
-        </tr>
-      </table>
-    </td>
-  </tr>
-</table>
+## About me
 
----
+I'm Luis Enrique Jarquin Cornejo, a Panama-based software engineer and full stack developer with 5+ years of experience building web applications. I enjoy the everyday craft of software development: understanding a problem, designing a solution, implementing it, reviewing it, and improving it until it genuinely works for the people using it.
 
-## 🎯 Sobre Mí
+I care about authenticity, professional standards, maintainable code, thoughtful interfaces and the engineering decisions behind a product. My primary ecosystem is Vue, Nuxt and TypeScript, and I'm expanding my cross-platform development skills through Angular, Ionic and Capacitor.
+
+I believe good software is not just about making something work — it's about making it understandable, reliable and sustainable over time.
+
+> Soy desarrollador por vocación. Me apasiona construir productos digitales auténticos, aprender todos los días y convertir ideas en soluciones que aporten valor real.
+
+## Featured project — BlueBank
 
 <div align="center">
-
-![Profile GIF](https://media.giphy.com/media/Code/20gIFSS0fUZti/giphy.gif)
-
+  <a href="https://github.com/LuisJarquin14/bluebank"><img src="./assets/bluebank.svg" alt="BlueBank — Open-source digital banking demo for web and mobile" width="100%" /></a>
 </div>
 
-> 💡 **Software Engineer** apasionado por crear soluciones tecnológicas innovadoras y escalables. Con más de **5 años de experiencia** en el desarrollo de aplicaciones web, me especializo en construir sistemas eficientes centrados en el usuario.
+**[BlueBank](https://github.com/LuisJarquin14/bluebank)** is my independent, open-source digital banking demo for web and mobile, designed around a shared codebase. It is a hands-on exploration of financial application architecture, reactive state, mobile-first experiences and backend integration.
 
-✨ **Lo que me define:**
-- 🎯 Enfoque en código limpio y mejores prácticas
-- 🤝 Valoración del trabajo en equipo y comunicación efectiva
-- 📚 Aprendizaje continuo y adaptación a nuevos desafíos
-- 💡 Búsqueda constante de impacto significativo
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white) ![Ionic](https://img.shields.io/badge/Ionic-3880FF?style=flat-square&logo=ionic&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Capacitor](https://img.shields.io/badge/Capacitor-119EFF?style=flat-square&logo=capacitor&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=black)
 
-> ⚠️ **Nota:** *No estoy en búsqueda activa de empleo*, pero estoy abierto a colaborar en proyectos interesantes, mentorías o charlas sobre desarrollo de software.
+| Project progress | Scope |
+| :--- | :--- |
+| Implemented | Feature-based structure, banking models, reactive service, responsive dashboard and routing |
+| Planned | Authentication, Supabase and PostgreSQL integration, row-level security, simulated transactions, digital cards, Android build and automated testing |
+| Status | In active development · MIT license · Educational project |
+
+[Explore the repository](https://github.com/LuisJarquin14/bluebank) · [View the roadmap](https://github.com/LuisJarquin14/bluebank#development-roadmap) · [Contributing](https://github.com/LuisJarquin14/bluebank/blob/main/CONTRIBUTING.md)
+
+*BlueBank is a portfolio and educational project, not a real financial institution. It does not process real money.*
+
+## What I build
+
+| Area | Work and engineering interests |
+| :--- | :--- |
+| Web applications | Responsive SaaS interfaces, reusable components, dashboards, forms, filtering and business workflows |
+| Full stack | API integrations, authentication flows, data modeling, relational databases and CRUD applications |
+| Mobile | Cross-platform applications using Angular, Ionic and Capacitor; currently exploring mobile architecture through BlueBank |
+| Modernization | Framework migrations, design-system adoption, dependency cleanup, UI parity and regression fixes |
+| Delivery and quality | Git workflows, pull requests, QA collaboration, testing, type checking, build validation and deployment |
+
+My recent work includes modernizing a Nuxt-based SaaS application, developing business workflow interfaces, and building an automotive catalog platform. Some professional projects are private, so their source code is not publicly linked here.
+
+## Technology stack
+
+### Core ecosystem
+
+| Domain | Technologies |
+| :--- | :--- |
+| Languages | JavaScript · TypeScript · HTML · CSS · SCSS |
+| Frontend | Vue 3 · Nuxt 4 · Nuxt UI · Tailwind CSS |
+| Backend & data | Node.js · Supabase · PostgreSQL · REST APIs |
+| Developer workflow | Git · GitHub · GitHub Actions · Bun · npm · Vercel |
+
+<p>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&amp;logo=typescript&amp;logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Vue%203-42b883?style=flat-square&amp;logo=vuedotjs&amp;logoColor=white" alt="Vue 3" />
+  <img src="https://img.shields.io/badge/Nuxt%204-00DC82?style=flat-square&amp;logo=nuxt&amp;logoColor=black" alt="Nuxt 4" />
+  <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&amp;logo=tailwindcss&amp;logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&amp;logo=supabase&amp;logoColor=black" alt="Supabase" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&amp;logo=github&amp;logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&amp;logo=vercel&amp;logoColor=white" alt="Vercel" />
+</p>
+
+### Expanding my toolkit
+
+- **Hands-on project development:** Angular, Ionic, Capacitor and reactive application architecture.
+- **Continued learning:** React, Python, backend engineering and automated testing.
+- **Additional technical background:** NestJS, Django, MySQL, SQLite and Bootstrap.
+
+## Engineering mindset
+
+```ts
+const engineeringPrinciples = {
+  code: 'Readable, typed and maintainable',
+  design: 'Thoughtful, accessible and consistent',
+  workflow: 'Small changes, code review and continuous improvement',
+  quality: 'Test assumptions, validate builds and learn from defects',
+  mindset: 'Curiosity, ownership and authenticity',
+};
+```
+
+I value practical architecture over unnecessary complexity, deliberate refactoring over quick fixes, and continuous learning over pretending to know everything.
+
+## Currently focusing on
+
+- Building BlueBank in public and documenting its progress.
+- Strengthening cross-platform mobile development and modern frontend architecture.
+- Improving software quality through type safety, testing and CI workflows.
+- Exploring meaningful collaborations and professional opportunities in software engineering.
+
+## Let's connect
+
+I'm open to professional conversations, collaborative projects and opportunities where I can contribute, learn and build meaningful software with a team.
+
+- **GitHub:** [@LuisJarquin14](https://github.com/LuisJarquin14)
+- **Email:** [Get in touch](mailto:luisjarquin.14@hotmail.com)
+- **Location:** Panama
 
 ---
-
-## 🛠️ Tech Stack & Habilidades
 
 <div align="center">
-
-### Lenguajes de Programación
-<table>
-  <tr>
-    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="50" height="50"/><br/><sub><b>JavaScript</b></sub></td>
-    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="50" height="50"/><br/><sub><b>TypeScript</b></sub></td>
-    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="50" height="50"/><br/><sub><b>Python</b></sub></td>
-  </tr>
-</table>
-
-### Frontend Development
-<table>
-  <tr>
-    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="50" height="50"/><br/><sub><b>HTML5</b></sub></td>
-    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="50" height="50"/><br/><sub><b>CSS3</b></sub></td>
-    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg" width="50" height="50"/><br/><sub><b>Vue.js</b></sub></td>
-    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nuxtjs/nuxtjs-original.svg" width="50" height="50"/><br/><sub><b>Nuxt.js</b></sub></td>
-    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" width="50" height="50"/><br/><sub><b>Tailwind</b></sub></td>
-    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" width="50" height="50"/><br/><sub><b>Bootstrap</b></sub></td>
-  </tr>
-</table>
-
-### Backend Development
-<table>
-  <tr>
-    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="50" height="50"/><br/><sub><b>Node.js</b></sub></td>
-    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nestjs/nestjs-original.svg" width="50" height="50"/><br/><sub><b>Nest.js</b></sub></td>
-    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" width="50" height="50"/><br/><sub><b>Django</b></sub></td>
-  </tr>
-</table>
-
-### Bases de Datos
-<table>
-  <tr>
-    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="50" height="50"/><br/><sub><b>PostgreSQL</b></sub></td>
-    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="50" height="50"/><br/><sub><b>MySQL</b></sub></td>
-    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" width="50" height="50"/><br/><sub><b>SQLite</b></sub></td>
-  </tr>
-</table>
-
-### Cloud & DevOps
-<table>
-  <tr>
-    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="50" height="50"/><br/><sub><b>AWS</b></sub></td>
-    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" width="50" height="50"/><br/><sub><b>Azure</b></sub></td>
-    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/netlify/netlify-original.svg" width="50" height="50"/><br/><sub><b>Netlify</b></sub></td>
-    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vercel/vercel-original.svg" width="50" height="50"/><br/><sub><b>Vercel</b></sub></td>
-  </tr>
-</table>
-
-### Herramientas & IDEs
-<table>
-  <tr>
-    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="50" height="50"/><br/><sub><b>Git</b></sub></td>
-    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="50" height="50"/><br/><sub><b>GitHub</b></sub></td>
-    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gitlab/gitlab-original.svg" width="50" height="50"/><br/><sub><b>GitLab</b></sub></td>
-    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="50" height="50"/><br/><sub><b>VS Code</b></sub></td>
-    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pycharm/pycharm-original.svg" width="50" height="50"/><br/><sub><b>PyCharm</b></sub></td>
-  </tr>
-</table>
-
+  <sub>Made with purpose in Panama · Luis Enrique Jarquin Cornejo</sub>
+  <br />
+  <b>Keep learning. Keep building. Stay authentic.</b>
 </div>
-
----
-
-## 🌐 Conectemos
-
-<div align="center">
-
-### 📫 ¡Siempre disponible para conectar!
-
-[![Email](https://img.shields.io/badge/📧-luisjarquin.14@hotmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:luisjarquin.14@hotmail.com)
-[![Phone](https://img.shields.io/badge/📱-%2B507%206696--3027-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](tel:+50766963027)
-
-### 📲 Redes Sociales
-
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/enriquedrum/)
-[![Twitter/X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/enriquedrum)
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/luis.e.jarquin/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](#)
-
----
-
-### 🏆 Perfil Resumen
-
-![Profile Views](https://komarev.com/ghpvc/?username=luisjarquin&style=for-the-badge&color=00C7B7)
-
-</div>
-
----
-
-<table align="center" width="100%">
-  <tr>
-    <td align="center">
-      <img src="https://capsule-render.vercel.app/api?type=footprint&color=0:gradient:8A2387,1:E94057,2:F12711&height=100" width="100%"/>
-      <br/><br/>
-      <h4>📍 Based in Panama | Building digital experiences since 2019</h4>
-      <sub>Feel free to reach out for collaborations, mentorship, or tech discussions!</sub>
-    </td>
-  </tr>
-</table>
