@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1440" height="480" viewBox="0 0 1440 480" role="img" aria-labelledby="title desc">
-<title id="title">Luis Enrique Jarquin Cornejo — Software Engineer and Full Stack Developer</title>
+<title id="title">Luis Enrique Jarquin Cornejo — Software Engineer — Frontend Specialist with Full Stack Experience</title>
 <desc id="desc">Dark graphite and crimson personal brand banner with a code editor and the motto Build with purpose. Engineer with precision. Create with authenticity.</desc>
 <defs>
  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#0a0b0f"/><stop offset="0.66" stop-color="#151820"/><stop offset="1" stop-color="#210d15"/></linearGradient>
@@ -25,7 +25,7 @@
 <text x="121" y="143" fill="#fa8a97" font-size="16" letter-spacing="2.7" font-weight="700">SOFTWARE ENGINEER</text>
 <text x="59" y="220" fill="#f8f9fb" font-size="63" font-weight="700" letter-spacing="-2.7">Luis Enrique</text>
 <text x="59" y="293" fill="#f8f9fb" font-size="63" font-weight="700" letter-spacing="-2.7">Jarquin Cornejo</text>
-<text x="64" y="339" fill="#cbd1dc" font-size="22" letter-spacing=".4">Full Stack Developer  /  Web &amp; Mobile</text>
+<text x="64" y="339" fill="#cbd1dc" font-size="22" letter-spacing=".4">Frontend Specialist  /  Full Stack Development</text>
 <text x="64" y="393" fill="#f4f5f8" font-size="20" font-weight="700">Build with purpose. Engineer with precision.</text>
 <text x="64" y="423" fill="#ff8795" font-size="20" font-weight="700">Create with authenticity.</text>
 </g>
@@ -39,8 +39,8 @@
 <g font-family="DejaVu Sans Mono, monospace" font-size="18">
 <g fill="#777e90" font-size="15" text-anchor="end"><text x="35" y="83">01</text><text x="35" y="115">02</text><text x="35" y="147">03</text><text x="35" y="179">04</text><text x="35" y="211">05</text><text x="35" y="243">06</text></g>
 <text x="57" y="83"><tspan fill="#ff8495">const</tspan><tspan fill="#e9ebf1"> developer = {</tspan></text>
-<text x="78" y="115"><tspan fill="#c7d1e4">craft: </tspan><tspan fill="#9be0b8">"software engineering"</tspan><tspan fill="#d5dbe5">,</tspan></text>
-<text x="78" y="147"><tspan fill="#c7d1e4">focus: </tspan><tspan fill="#9be0b8">"web &amp; mobile"</tspan><tspan fill="#d5dbe5">,</tspan></text>
+<text x="78" y="115"><tspan fill="#c7d1e4">specialty: </tspan><tspan fill="#9be0b8">"frontend engineering"</tspan><tspan fill="#d5dbe5">,</tspan></text>
+<text x="78" y="147"><tspan fill="#c7d1e4">scope: </tspan><tspan fill="#9be0b8">"full stack development"</tspan><tspan fill="#d5dbe5">,</tspan></text>
 <text x="78" y="179"><tspan fill="#c7d1e4">mindset: </tspan><tspan fill="#9be0b8">"always learning"</tspan><tspan fill="#d5dbe5">,</tspan></text>
 <text x="78" y="211"><tspan fill="#c7d1e4">authentic: </tspan><tspan fill="#ff8495">true</tspan></text>
 <text x="57" y="243" fill="#e9ebf1">};</text>
